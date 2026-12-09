@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d2b">
+  <title>Calendario de Adviento ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="hero">
+    <div class="garland" aria-hidden="true">✦ ❄ ✦ ❄ ✦ ❄ ✦</div>
+    <p class="eyebrow">UNA SORPRESA CADA DÍA</p>
+    <h1>Calendario de<br><span>Adviento</span></h1>
+    <p class="subtitle">15 días llenos de mucho amor</p>
+    <div class="hero-rule"><span>❄</span></div>
+    <p class="intro">Una pequeña sorpresa para ti, desde hoy hasta Navidad.<br>Hecho con todo mi amor. ❤️</p>
+    <div class="date-pill">10 — 24 DICIEMBRE <span>·</span> 2026</div>
+  </header>
+
+  <main class="main">
+    <section class="countdown-panel" aria-live="polite">
+      <div class="countdown-icon">🎄</div>
+      <div>
+        <p class="countdown-title" id="status-title">La magia está por comenzar</p>
+        <p class="countdown-copy" id="status-copy">Cada día se descubrirá una nueva sorpresa.</p>
+      </div>
+    </section>
+
+    <section class="calendar-section">
+      <div class="section-heading">
+        <p class="eyebrow">TU CUENTA REGRESIVA</p>
+        <h2>Abre una ventanita de amor</h2>
+        <p>Las sorpresas se desbloquean día a día.</p>
+      </div>
+      <div class="calendar-grid" id="calendar" aria-label="Calendario de adviento"></div>
+    </section>
+    <p class="closing">Que la Navidad nos encuentre juntitos. <span>❤️</span></p>
+  </main>
+
+  <footer>CON MUCHO AMOR · NAVIDAD 2026</footer>
+
+  <div class="modal-backdrop" id="modal" hidden>
+    <article class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-day">
+      <button class="close" id="close-modal" aria-label="Cerrar">×</button>
+      <div class="modal-snow">✦ ❄ ✦</div>
+      <p class="eyebrow">TU SORPRESA DE HOY</p>
+      <h2 id="modal-day">Día 10</h2>
+      <div id="gift-content" class="gift-content"></div>
+      <p class="modal-signoff">Con amor, para ti. ❤️</p>
+    </article>
+  </div>
+
+  <script src="regalos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

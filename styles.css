@@ -1,0 +1,58 @@
+ :root {
+  --pine: #173d2b; --pine2: #24543b; --red: #9f2635; --red2: #bd3b46;
+  --gold: #d7b56d; --cream: #fbf6eb; --ink: #26372c; --muted: #66766a;
+}
+* { box-sizing: border-box; }
+body { margin:0; color:var(--ink); background:var(--cream); font-family:"DM Sans",sans-serif; min-height:100vh; overflow-x:hidden; }
+body::before { content:""; position:fixed; inset:0; pointer-events:none; opacity:.24; background-image:radial-gradient(#d8c89f .7px,transparent .7px); background-size:17px 17px; z-index:-1; }
+.hero { position:relative; text-align:center; color:#fff9e9; padding:48px 20px 42px; background:radial-gradient(ellipse at 50% 0%,#2c6544 0%,var(--pine) 66%); overflow:hidden; }
+.hero::before,.hero::after { content:""; position:absolute; width:240px; height:240px; border:1px solid rgba(215,181,109,.23); border-radius:50%; top:-150px; }
+.hero::before { left:-110px; } .hero::after { right:-110px; }
+.garland { color:var(--gold); letter-spacing:13px; font-size:18px; margin-bottom:25px; }
+.eyebrow { color:var(--gold); font-size:10px; font-weight:700; letter-spacing:3px; margin:0 0 13px; }
+h1,h2 { font-family:"Playfair Display",Georgia,serif; font-weight:600; }
+h1 { font-size:clamp(46px,8vw,76px); line-height:.99; margin:0; letter-spacing:-1.8px; }
+h1 span { color:#e6c77f; }
+.subtitle { font-family:"Playfair Display",Georgia,serif; font-style:italic; font-size:clamp(18px,3vw,23px); margin:19px 0 0; color:#f1dfb8; }
+.hero-rule { width:180px; margin:22px auto 17px; color:var(--gold); display:flex; align-items:center; gap:10px; }
+.hero-rule::before,.hero-rule::after { content:""; height:1px; background:rgba(215,181,109,.55); flex:1; }
+.intro { color:#e4eadf; font-size:13px; line-height:1.8; margin:0; }
+.date-pill { display:inline-flex; gap:10px; align-items:center; margin-top:23px; border:1px solid rgba(215,181,109,.55); color:#f0d99e; padding:9px 17px; border-radius:30px; font-size:10px; letter-spacing:2px; font-weight:700; }
+.main { max-width:950px; margin:0 auto; padding:30px 20px 55px; }
+.countdown-panel { display:flex; gap:14px; align-items:center; max-width:600px; margin:0 auto 43px; padding:15px 19px; border:1px solid #e8dcc1; border-radius:14px; background:rgba(255,255,255,.62); box-shadow:0 7px 25px rgba(42,56,39,.05); }
+.countdown-icon { font-size:27px; }
+.countdown-title { margin:0 0 4px; font-family:"Playfair Display",Georgia,serif; font-size:17px; color:var(--pine); }
+.countdown-copy { margin:0; color:var(--muted); font-size:12px; }
+.section-heading { text-align:center; margin-bottom:24px; }
+.section-heading .eyebrow { color:var(--red); margin-bottom:8px; }
+.section-heading h2 { font-size:clamp(25px,4vw,34px); color:var(--pine); margin:0 0 7px; }
+.section-heading p:last-child { margin:0; color:var(--muted); font-size:13px; }
+.calendar-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:13px; }
+.door { position:relative; min-height:125px; border:1px solid #d9c18b; border-radius:12px; color:#fff6e2; background:linear-gradient(145deg,#b23b45,#842431); box-shadow:0 5px 0 #6f202b,0 9px 18px rgba(74,35,30,.10); padding:14px 8px; cursor:pointer; transition:transform .18s,filter .18s; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:6px; overflow:hidden; }
+.door::before { content:""; position:absolute; inset:6px; border:1px solid rgba(246,220,158,.42); border-radius:8px; pointer-events:none; }
+.door:hover:not(:disabled) { transform:translateY(-4px); filter:brightness(1.07); }
+.door .day-number { font-family:"Playfair Display",Georgia,serif; font-size:38px; line-height:1; color:#ffe6a8; }
+.door .door-label { font-size:9px; letter-spacing:1.4px; text-transform:uppercase; }
+.door .door-icon { font-size:19px; }
+.door.opened { background:linear-gradient(145deg,#285a3d,#173d2b); border-color:#c6a45f; box-shadow:0 5px 0 #102d20,0 9px 18px rgba(28,57,39,.12); }
+.door.locked { background:linear-gradient(145deg,#d8d1bd,#b8b09c); color:#777462; border-color:#c7bda5; box-shadow:0 5px 0 #a39b88,0 8px 15px rgba(40,40,30,.07); cursor:not-allowed; }
+.door.locked .day-number { color:#716f61; } .door.locked::before { border-color:rgba(255,255,255,.5); }
+.door.locked .door-icon { filter:grayscale(1); opacity:.7; }
+.closing { text-align:center; color:var(--pine); font-family:"Playfair Display",Georgia,serif; font-style:italic; margin:42px 0 0; font-size:19px; }
+.closing span { color:var(--red); }
+footer { text-align:center; color:#8b927f; font-size:9px; letter-spacing:2px; padding:0 15px 25px; }
+.modal-backdrop { position:fixed; inset:0; z-index:10; background:rgba(9,25,16,.76); display:grid; place-items:center; padding:18px; }
+.modal-backdrop[hidden] { display:none; }
+.modal { position:relative; width:min(100%,510px); max-height:90vh; overflow:auto; background:#fffaf0; border:1px solid var(--gold); border-radius:18px; padding:35px 27px 27px; text-align:center; box-shadow:0 25px 80px rgba(0,0,0,.3); }
+.modal::before { content:""; position:absolute; inset:8px; border:1px solid #e7d8b5; border-radius:12px; pointer-events:none; }
+.close { position:absolute; top:12px; right:15px; border:0; background:transparent; color:var(--pine); font-size:29px; cursor:pointer; z-index:1; }
+.modal-snow { color:var(--gold); letter-spacing:8px; margin-bottom:17px; }
+.modal .eyebrow { color:var(--red); }
+.modal h2 { color:var(--pine); font-size:36px; margin:0 0 17px; }
+.gift-content { position:relative; z-index:1; color:#435447; font-size:15px; line-height:1.8; white-space:normal; }
+.gift-content p { margin:10px 0; }
+.gift-content img { display:block; max-width:100%; max-height:330px; object-fit:contain; border-radius:12px; margin:15px auto; box-shadow:0 7px 22px rgba(0,0,0,.12); }
+.gift-content a { display:inline-block; margin:10px 0; color:var(--red); font-weight:700; }
+.modal-signoff { position:relative; z-index:1; color:var(--red); font-family:"Playfair Display",Georgia,serif; font-style:italic; margin:24px 0 0; }
+@media(max-width:650px) { .calendar-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; } .door { min-height:112px; } .main { padding-left:15px; padding-right:15px; } .hero { padding-top:38px; } }
+@media(max-width:360px) { .door { min-height:100px; } .door .day-number { font-size:32px; } }

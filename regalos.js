@@ -1,0 +1,31 @@
+/*
+  EDITA TUS SORPRESAS AQUÍ ❤️
+  - Cambia el texto de cada día.
+  - Para una foto, pon image: "imagenes/foto-10.jpg"
+  - Para un video/canción, agrega link: "https://..."
+  - Deja image o link vacío si no lo necesitas.
+  - Guarda el archivo y vuelve a publicar la página para que los cambios se vean en el enlace.
+*/
+const CALENDAR_CONFIG = {
+  year: 2026,
+  timeZone: "America/Bogota",
+  title: "Calendario de Adviento",
+  subtitle: "15 días llenos de mucho amor",
+  gifts: [
+    { day: 10, title: "Una razón para sonreír", message: "Hoy empieza nuestra cuenta regresiva. Quiero recordarte lo especial que eres para mí. ❤️", image: "", link: "", linkText: "" },
+    { day: 11, title: "Un recuerdo bonito", message: "Aquí va un recuerdo que siempre me hace feliz...", image: "", link: "", linkText: "" },
+    { day: 12, title: "Una canción para ti", message: "Esta canción me hace pensar en nosotros.", image: "", link: "https://open.spotify.com/", linkText: "Escuchar nuestra canción" },
+    { day: 13, title: "Razones que me enamoran", message: "Me encanta tu forma de ser, tu sonrisa y cómo haces especiales hasta los días más normales.", image: "", link: "", linkText: "" },
+    { day: 14, title: "Un plan juntos", message: "Hoy tienes una misión: guardar un ratito para nosotros. ❤️", image: "", link: "", linkText: "" },
+    { day: 15, title: "Una foto especial", message: "Un pedacito de nuestra historia.", image: "", link: "", linkText: "" },
+    { day: 16, title: "Un abrazo pendiente", message: "Canjeable por el abrazo más largo del mundo. Sin fecha de vencimiento.", image: "", link: "", linkText: "" },
+    { day: 17, title: "Mi parte favorita", message: "Mi parte favorita de cualquier día es compartirlo contigo.", image: "", link: "", linkText: "" },
+    { day: 18, title: "Un deseo para nosotros", message: "Deseo que sigamos coleccionando momentos, viajes, risas y aventuras.", image: "", link: "", linkText: "" },
+    { day: 19, title: "Una sorpresa", message: "¡Hoy toca sorpresa! Aquí puedes escribir una pista o contarle qué preparaste.", image: "", link: "", linkText: "" },
+    { day: 20, title: "Nuestro próximo plan", message: "Se viene un plan que quiero vivir contigo...", image: "", link: "", linkText: "" },
+    { day: 21, title: "Gracias por existir", message: "Gracias por acompañarme, por quererme y por ser tú.", image: "", link: "", linkText: "" },
+    { day: 22, title: "Un momento para nosotros", message: "Hoy quiero que hagamos algo que nos encante a los dos.", image: "", link: "", linkText: "" },
+    { day: 23, title: "Casi Navidad", message: "Mañana es Navidad, pero mi regalo favorito sigue siendo tenerte en mi vida.", image: "", link: "", linkText: "" },
+    { day: 24, title: "Feliz Navidad, mi amor", message: "Gracias por hacer mi vida más bonita. Que esta sea una de muchas Navidades juntos. Te amo. ❤️", image: "", link: "", linkText: "" }
+  ]
+};
