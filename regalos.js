@@ -12,7 +12,7 @@ const CALENDAR_CONFIG = {
   title: "Calendario de Adviento",
   subtitle: "15 días llenos de mucho amor",
   gifts: [
-    { day: 9, title: "Nuestro mes", message: "Quería que el primer día fuera el día de nuestro mes, tenerte en mi vida ha sido una de las mejores cosas que me han pasado, gracias por darle luz a mi vida, TE AMO. Vamos a celebrar haciendo lo que tanto nos gusta como empezamos, caminando y comiendo. ❤️", image: "imagenes-nosotros.jpeg", link: "", linkText: "" },
+    { day: 10, title: "Nuestro mes", message: "Quería que el primer día fuera el día de nuestro mes, tenerte en mi vida ha sido una de las mejores cosas que me han pasado, gracias por darle luz a mi vida, TE AMO. Vamos a celebrar haciendo lo que tanto nos gusta, como empezamos. ❤️", image: "imagenes-nosotros.jpeg", link: "", linkText: "" },
     { day: 11, title: "Un recuerdo bonito", message: "Aquí va un recuerdo que siempre me hace feliz...", image: "", link: "", linkText: "" },
     { day: 12, title: "Una canción para ti", message: "Esta canción me hace pensar en nosotros.", image: "", link: "https://open.spotify.com/", linkText: "Escuchar nuestra canción" },
     { day: 13, title: "Razones que me enamoran", message: "Me encanta tu forma de ser, tu sonrisa y cómo haces especiales hasta los días más normales.", image: "", link: "", linkText: "" },
