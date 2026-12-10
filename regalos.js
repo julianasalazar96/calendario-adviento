@@ -13,7 +13,7 @@ const CALENDAR_CONFIG = {
   subtitle: "15 días llenos de mucho amor",
   gifts: [
     { day: 10, time: "06:00", title: "Nuestro mes", message: "Quería que el primer día fuera el día de nuestro mes, tenerte en mi vida ha sido una de las mejores cosas que me han pasado, gracias por darle luz a mi vida, TE AMO. Vamos a celebrar haciendo lo que tanto nos gusta, como empezamos. ❤️", image: "imagenes-nosotros.jpeg", link: "", linkText: "" },
-    { day: 11, time: "18:35", title: "Una sorpresa", message: "¡Hoy toca sorpresa! Una de las cosas que amo es consentirte, esto era algo que querías hace unos días, además de que tienes una obsesion por tener los pies suavecitosss, así que disfrutalo, TE AMOOOO", image: "", link: "", linkText: "" },
+    { day: 11, time: "18:35", title: "Una sorpresa", message: "¡Hoy toca sorpresa! Una de las cosas que amo es consentirte, esto era algo que querías hace unos días, además de que tienes una obsesion por tener los pies suavecitosss, así que disfrutalo, TE AMOOOO", image: "imagenes-gel.jpeg", link: "", linkText: "" },
     { day: 12, time: "06:00", title: "Una canción para ti", message: "Esta canción me hace pensar en nosotros.", image: "", link: "https://open.spotify.com/", linkText: "Escuchar nuestra canción" },
     { day: 13, time: "06:00", title: "Razones que me enamoran", message: "Me encanta tu forma de ser, tu sonrisa y cómo haces especiales hasta los días más normales.", image: "", link: "", linkText: "" },
     { day: 14, time: "06:00", title: "Un plan juntos", message: "Hoy tienes una misión: guardar un ratito para nosotros. ❤️", image: "", link: "", linkText: "" },
