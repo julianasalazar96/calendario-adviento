@@ -16,7 +16,18 @@ const CALENDAR_CONFIG = {
     { day: 11, time: "09:30", title: "Una canción para ti", message: "Esta canción me hace pensar en que tu siempre vas a ser el mejor lugar para estar, no importa el dia, ni el lugar, si estamos lejos o cerca, tu siempre vas a ser mi lugar favorito, mi hogar siempre va a ser donde sea que estes tu, TE AMO y no veo la hora de tener una vida junto a ti", image: "", link: "https://open.spotify.com/track/5rYS63g3KKshTaKPhyeHj6?si=6fXI7ZjSRNCOoMeb0cEgVQ&utm_source=copy-link", linkText: "Escuchar la canción" },
     { day: 12, time: "17:00", title: "Una sorpresa", message: "¡Hoy toca sorpresa! Una de las cosas que amo es consentirte, esto era algo que querías hace unos días, además de que tienes una obsesion por tener los pies suavecitosss, disfrutalo, TE AMOOOO, te amo, te amooooooooooooooo, T E A M O", image: "", link: "", linkText: "" },
     { day: 13, time: "08:00", title: "Una sorpresa", message: "¡Hoy toca sorpresa otra vezzzz! Esta es la forma correcta de ir al gimnasio llegando a los 30, además de que tiene muchos beneficios para entrenar, siempre quiero cuidarte mi princesa lindaaaaa.", image: "", link: "", linkText: "" },
-    { day: 14, time: "10:30", title: "Un plan juntos", message: "Hoy tienes una misión: guardar un ratito para nosotros. ❤️", image: "", link: "", linkText: "" },
+    { day: 14, time: "11:00", title: "10 cosas que amo de ti", message: `1. La forma en la que me amas
+      2. Esa boquita tan hermosaaa
+      3. Cuando me dices que me amas y terminas dandome un besito
+      4. Lo mucho que me cuidas
+      5. Todo lo que haces para ser mejor para nuestra relación
+      6. Las ganas con las que haces las cosas
+      7. Todo lo que te esfuerzas para ser mejor cada, en lo personal, en lo profesional, en estar bien para ti
+      8. La forma en la que cuidad
+
+      Gracias por hacer mis días más felices.
+
+Te amo muchísimo. ❤️`, image: "", link: "", linkText: "" },
     { day: 15, time: "10:00", title: "Una foto especial", message: "Un pedacito de nuestra historia.", image: "", link: "", linkText: "" },
     { day: 16, time: "08:00", title: "Un abrazo pendiente", message: "Canjeable por el abrazo más largo del mundo. Sin fecha de vencimiento.", image: "", link: "", linkText: "" },
     { day: 17, time: "09:00", title: "Mi parte favorita", message: "Mi parte favorita de cualquier día es compartirlo contigo.", image: "", link: "", linkText: "" },
