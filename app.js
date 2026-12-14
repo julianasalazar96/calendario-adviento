@@ -95,6 +95,8 @@
 
     const message = document.createElement("p");
     message.textContent = gift.message || "Tengo una sorpresa para ti. ❤️";
+    message.style.whiteSpace = "pre-line";
+    message.style.lineHeight = "1.7";
     giftContent.appendChild(message);
 
     if (gift.image) {
