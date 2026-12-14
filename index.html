@@ -55,7 +55,52 @@
     </article>
   </div>
 
-  <script src="regalos.js"></script>
-  <script src="app.js"></script>
+  <script src="regalos.js?v=20261214"></script>
+  <script src="app.js?v=20261214"></script>
+  
+<script>
+(() => {
+  const repo = "julianasalazar96/calendario-adviento";
+  const api = `https://api.github.com/repos/${repo}/commits/main`;
+
+  let lastCommit = null;
+  let reloading = false;
+
+  async function checkForUpdates() {
+    if (reloading) return;
+
+    try {
+      const response = await fetch(api, {
+        cache: "no-store",
+        headers: { "Accept": "application/vnd.github+json" }
+      });
+
+      if (!response.ok) return;
+
+      const data = await response.json();
+      const latestCommit = data.sha;
+
+      if (lastCommit === null) {
+        lastCommit = latestCommit;
+        return;
+      }
+
+      if (latestCommit !== lastCommit) {
+        reloading = true;
+
+        // Da tiempo a GitHub Pages para publicar los cambios.
+        setTimeout(() => {
+          window.location.reload();
+        }, 120000);
+      }
+    } catch (error) {
+      console.log("No se pudo comprobar si hay actualizaciones.");
+    }
+  }
+
+  checkForUpdates();
+  setInterval(checkForUpdates, 120000);
+})();
+</script>
 </body>
 </html>
