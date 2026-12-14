@@ -18,16 +18,18 @@ const CALENDAR_CONFIG = {
     { day: 13, time: "08:00", title: "Una sorpresa", message: "¡Hoy toca sorpresa otra vezzzz! Esta es la forma correcta de ir al gimnasio llegando a los 30, además de que tiene muchos beneficios para entrenar, siempre quiero cuidarte mi princesa lindaaaaa.", image: "", link: "", linkText: "" },
     { day: 14, time: "11:00", title: "10 cosas que amo de ti", message: `1. La forma en la que me amas
       2. Esa boquita tan hermosaaa
-      3. Cuando me dices que me amas y terminas dandome un besito
+      3. Lo que eres conmigo cuando estamos juntas
       4. Lo mucho que me cuidas
       5. Todo lo que haces para ser mejor para nuestra relación
       6. Las ganas con las que haces las cosas
-      7. Todo lo que te esfuerzas para ser mejor cada, en lo personal, en lo profesional, en estar bien para ti
-      8. La forma en la que cuidad
+      7. Todo lo que te esfuerzas para ser mejor cada día, en lo personal, en lo profesional, en estar bien para ti
+      8. La forma en la que cuidadas y amas a las personas que te rodean
+      9. La capacidad que tienes de reinventarte, de encontrar el camino así te sientas perdida
+      10. Como me miras con esos ojitos tan hermososss
 
-      Gracias por hacer mis días más felices.
+      Gracias por hacer mis días más felices, por llegar a mi vida, te eligiría en todas mis vidas
 
-Te amo muchísimo. ❤️`, image: "", link: "", linkText: "" },
+      Te amo muchísimo. ❤️`, image: "", link: "", linkText: "" },
     { day: 15, time: "10:00", title: "Una foto especial", message: "Un pedacito de nuestra historia.", image: "", link: "", linkText: "" },
     { day: 16, time: "08:00", title: "Un abrazo pendiente", message: "Canjeable por el abrazo más largo del mundo. Sin fecha de vencimiento.", image: "", link: "", linkText: "" },
     { day: 17, time: "09:00", title: "Mi parte favorita", message: "Mi parte favorita de cualquier día es compartirlo contigo.", image: "", link: "", linkText: "" },
