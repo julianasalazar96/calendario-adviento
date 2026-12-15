@@ -99,11 +99,20 @@
     message.style.lineHeight = "1.7";
     giftContent.appendChild(message);
 
-    if (gift.image) {
-      const img = document.createElement("img");
-      img.src = gift.image;
-      img.alt = "Una sorpresa especial";
-      giftContent.appendChild(img);
+    const photos = gift.images || (gift.image ? [gift.image] : []);
+
+    if (photos.length > 0) {
+      const gallery = document.createElement("div");
+      gallery.className = "gift-gallery";
+
+      photos.forEach((photo, index) => {
+        const img = document.createElement("img");
+        img.src = photo;
+        img.alt = `Recuerdo especial ${index + 1}`;
+        gallery.appendChild(img);
+      });
+
+      giftContent.appendChild(gallery);
     }
 
     if (gift.link) {
