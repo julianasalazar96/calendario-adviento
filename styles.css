@@ -56,3 +56,23 @@ footer { text-align:center; color:#8b927f; font-size:9px; letter-spacing:2px; pa
 .modal-signoff { position:relative; z-index:1; color:var(--red); font-family:"Playfair Display",Georgia,serif; font-style:italic; margin:24px 0 0; }
 @media(max-width:650px) { .calendar-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; } .door { min-height:112px; } .main { padding-left:15px; padding-right:15px; } .hero { padding-top:38px; } }
 @media(max-width:360px) { .door { min-height:100px; } .door .day-number { font-size:32px; } }
+.gift-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.gift-gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+@media (max-width: 480px) {
+  .gift-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+}
