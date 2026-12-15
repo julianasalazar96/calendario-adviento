@@ -35,8 +35,20 @@ const CALENDAR_CONFIG = {
       time: "10:00",
       title: "Nuestra historia en fotos",
       message: "Un pedacito de nuestra historia❤️",
-      images: [ ""
-                                                                                                                       
+      images: [
+        "imagenes-foto1.jpeg",
+        "imagenes-foto2.jpeg",
+        "imagenes-foto4.jpeg",
+        "imagenes-foto3.jpeg",
+        "imagenes-foto5.jpeg",
+        "imagenes-foto7.jpeg",
+        "imagenes-foto6.jpeg",
+        "imagenes-foto12.jpeg",
+        "imagenes-foto8.jpeg",
+        "imagenes-foto9.jpeg",
+        "imagenes-foto11.jpeg",
+        "imagenes-foto13.jpeg",
+        "imagenes-foto10.jpeg"
       ],
       link: "",
       linkText: ""
