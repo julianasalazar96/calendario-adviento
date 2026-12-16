@@ -76,3 +76,80 @@ footer { text-align:center; color:#8b927f; font-size:9px; letter-spacing:2px; pa
     gap: 8px;
   }
 }
+
+/* Quiz romántico */
+.quiz-progress {
+  color: #9f2635;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.quiz-question {
+  color: #173d2b;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+  margin: 20px 0;
+}
+
+.quiz-options {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.quiz-option {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d7b56d;
+  border-radius: 10px;
+  background: #fff;
+  color: #26372c;
+  font-size: 14px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.quiz-option:hover:not(:disabled) {
+  background: #f5ead0;
+}
+
+.quiz-option.correct {
+  background: #dcebdc;
+  border-color: #285a3d;
+  color: #173d2b;
+}
+
+.quiz-option.incorrect {
+  background: #f6dede;
+  border-color: #9f2635;
+  color: #842431;
+}
+
+.quiz-option:disabled {
+  cursor: default;
+}
+
+.quiz-feedback {
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 25px;
+}
+
+.quiz-next {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 30px;
+  background: #173d2b;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 15px auto;
+}
+
+.quiz-result {
+  color: #9f2635;
+  font-size: 25px;
+  font-weight: bold;
+  margin: 20px 0;
+}
