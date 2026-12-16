@@ -108,7 +108,7 @@ const CALENDAR_CONFIG = {
             "Que las cosas no salgan como esperaba"
           ],
           answer: 3
-        }
+        },
         {
           question: "Si me metieran a la carcel, ¿cuál sería la razón?",
           options: [
@@ -118,7 +118,7 @@ const CALENDAR_CONFIG = {
             "Pegarle a un policia"
           ],
           answer: 1
-        }
+        },
         {
           question: "¿Qué es lo primero que hago cuando tengo un día libre?",
           options: [
@@ -128,7 +128,7 @@ const CALENDAR_CONFIG = {
             "Organizar"
           ],
           answer: 0
-        }
+        },
         {
           question: "¿Qué me cuesta más?",
           options: [
@@ -138,7 +138,7 @@ const CALENDAR_CONFIG = {
             "Todas las anteriores"
           ],
           answer: 3
-        }
+        },
         {
           question: "¿Qué me parece más provocador?",
           options: [
@@ -148,7 +148,7 @@ const CALENDAR_CONFIG = {
             "Un beso inesperado"
           ],
           answer: 2
-        }
+        },
         {
           question: "¿Qué cosa me hace sentir que estoy aprovechando la vida?",
           options: [
