@@ -32,7 +32,7 @@ const CALENDAR_CONFIG = {
       Te amo muchísimo. ❤️`, image: "", link: "", linkText: "" },
     { 
       day: 15,
-      time: "10:00",
+      time: "09:30",
       title: "Nuestra historia en fotos",
       message: "Un pedacito de nuestra historia❤️",
       images: [
@@ -53,7 +53,116 @@ const CALENDAR_CONFIG = {
       link: "",
       linkText: ""
     },
-    { day: 16, time: "10:00", title: "Un abrazo pendiente", message: "Canjeable por el abrazo más largo del mundo. Sin fecha de vencimiento.", image: "", link: "", linkText: "" },
+    {
+      day: 16,
+      time: "10:00",
+      title: "¿Qué tanto conoces a tu novia?",
+      message: "Donde no saques 10/10 vamos teniendo un problemita serio",
+      quiz: [
+        {
+          question: "Si pudiera comer con cualquier persona del mundo, ¿a quién elegiría?",
+          options: [
+            "Sascha Fitness",
+            "Sara Landry",
+            "Mi noooooviiiaaaa herrrrmosa",
+            "Adri Zip"
+          ],
+          answer: 2
+        },
+        {
+          question: "Si pudiera eliminar una cosa del planeta, ¿qué eliminaría?",
+          options: [
+            "La papaya",
+            "Las cucarachas",
+            "El mondongo",
+            "Las personas que caminan lento"
+          ],
+          answer: 1
+        },
+        {
+          question: "Si solo pudiera tomar una cosa durante un mes, ¿qué elegiría?",
+          options: [
+            "Coca Cola Zero con hielo",
+            "Agua",
+            "Limonada",
+            "Cerveza"
+          ],
+          answer: 0
+        },
+        {
+          question: "¿Qué es lo que más disfruto hacer contigo?",
+          options: [
+            "Viajar",
+            "Arruncharnos",
+            "Salir a comer",
+            "Simplemente estar juntas"
+          ],
+          answer: 3
+        },
+        {
+          question: "¿Qué cosa me puede hacer perder la paciencia más rápido?",
+          options: [
+            "Que lleguen tarde",
+            "Que me cambien los planes",
+            "Que no me escuchen",
+            "Que las cosas no salgan como esperaba"
+          ],
+          answer: 3
+        }
+        {
+          question: "Si me metieran a la carcel, ¿cuál sería la razón?",
+          options: [
+            "Robarme algo",
+            "Hacer algo impulsivo",
+            "Matar a alguien",
+            "Pegarle a un policia"
+          ],
+          answer: 1
+        }
+        {
+          question: "¿Qué es lo primero que hago cuando tengo un día libre?",
+          options: [
+            "Hacer ejercicio",
+            "Dormir hasta tarde",
+            "Ver television",
+            "Organizar"
+          ],
+          answer: 0
+        }
+        {
+          question: "¿Qué me cuesta más?",
+          options: [
+            "Pedir ayuda",
+            "Expresar lo que siento",
+            "Responder los mensajes",
+            "Todas las anteriores"
+          ],
+          answer: 3
+        }
+        {
+          question: "¿Qué me parece más provocador?",
+          options: [
+            "Una caricia inesperada",
+            "Una mirada intensa",
+            "Un susurro y un beso al oído",
+            "Un beso inesperado"
+          ],
+          answer: 2
+        }
+        {
+          question: "¿Qué cosa me hace sentir que estoy aprovechando la vida?",
+          options: [
+            "Comprar ropa",
+            "Descansar",
+            "Viajar",
+            "Trabajar"
+          ],
+          answer: 2
+        }
+      ],
+      link: "",
+      linkText: ""
+    },
     { day: 17, time: "09:00", title: "Mi parte favorita", message: "Mi parte favorita de cualquier día es compartirlo contigo.", image: "", link: "", linkText: "" },
     { day: 18, time: "06:00", title: "Un deseo para nosotros", message: "Deseo que sigamos coleccionando momentos, viajes, risas y aventuras.", image: "", link: "", linkText: "" },
     { day: 19, time: "06:00", title: "Una sorpresa", message: "¡Hoy toca sorpresa! Aquí puedes escribir una pista o contarle qué preparaste.", image: "", link: "", linkText: "" },
