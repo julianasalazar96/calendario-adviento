@@ -53,7 +53,7 @@ const CALENDAR_CONFIG = {
       link: "",
       linkText: ""
     },
-    { day: 16, time: "08:00", title: "Un abrazo pendiente", message: "Canjeable por el abrazo más largo del mundo. Sin fecha de vencimiento.", image: "", link: "", linkText: "" },
+    { day: 16, time: "10:00", title: "Un abrazo pendiente", message: "Canjeable por el abrazo más largo del mundo. Sin fecha de vencimiento.", image: "", link: "", linkText: "" },
     { day: 17, time: "09:00", title: "Mi parte favorita", message: "Mi parte favorita de cualquier día es compartirlo contigo.", image: "", link: "", linkText: "" },
     { day: 18, time: "06:00", title: "Un deseo para nosotros", message: "Deseo que sigamos coleccionando momentos, viajes, risas y aventuras.", image: "", link: "", linkText: "" },
     { day: 19, time: "06:00", title: "Una sorpresa", message: "¡Hoy toca sorpresa! Aquí puedes escribir una pista o contarle qué preparaste.", image: "", link: "", linkText: "" },
