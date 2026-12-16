@@ -55,7 +55,7 @@ const CALENDAR_CONFIG = {
     },
     {
       day: 16,
-      time: "10:00",
+      time: "09:30",
       title: "¿Qué tanto conoces a tu novia?",
       message: "Donde no saques 10/10 vamos teniendo un problemita serio",
       quiz: [
