@@ -189,13 +189,13 @@ function renderQuiz(questions) {
 
     if (score === questions.length) {
       message.textContent =
-        "¡Increíble! Te sabes nuestra historia de memoria. Eres mi persona favorita. ❤️";
+        "¡Increíble! No te tenia tanta fe, TE AMOOO";
     } else if (score >= questions.length / 2) {
       message.textContent =
-        "¡Muy bien! Tenemos muchos recuerdos que nunca voy a olvidar. Te amo. 🥰";
+        "¡Muy bien! Pero te quedó faltando, te resto unos punticos";
     } else {
       message.textContent =
-        "Parece que tenemos que crear muchos más recuerdos juntos. ¡Y eso me encanta! ❤️";
+        "No sabes es nadaaaaaaaaaaaa de mi jaja";
     }
 
     giftContent.append(heading, result, message);
