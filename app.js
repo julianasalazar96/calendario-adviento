@@ -87,6 +87,123 @@
     }
   }
 
+function renderQuiz(questions) {
+  let currentQuestion = 0;
+  let score = 0;
+  let answered = false;
+
+  function showQuestion() {
+    giftContent.replaceChildren();
+
+    const question = questions[currentQuestion];
+
+    const progress = document.createElement("p");
+    progress.textContent =
+      `Pregunta ${currentQuestion + 1} de ${questions.length}`;
+    progress.className = "quiz-progress";
+    giftContent.appendChild(progress);
+
+    const heading = document.createElement("h3");
+    heading.textContent = question.question;
+    heading.className = "quiz-question";
+    giftContent.appendChild(heading);
+
+    const optionsContainer = document.createElement("div");
+    optionsContainer.className = "quiz-options";
+
+    const feedback = document.createElement("p");
+    feedback.className = "quiz-feedback";
+
+    const nextButton = document.createElement("button");
+    nextButton.textContent =
+      currentQuestion === questions.length - 1
+        ? "Ver mi resultado ❤️"
+        : "Siguiente pregunta →";
+    nextButton.className = "quiz-next";
+    nextButton.hidden = true;
+
+    question.options.forEach((option, index) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = option;
+      button.className = "quiz-option";
+
+      button.addEventListener("click", () => {
+        if (answered) return;
+        answered = true;
+
+        const correct = index === question.answer;
+
+        if (correct) {
+          score++;
+          feedback.textContent = "¡Muy bien! ❤️ Esa era la respuesta.";
+          button.classList.add("correct");
+        } else {
+          feedback.textContent =
+            `¡Casi! La respuesta correcta era: ${question.options[question.answer]}.`;
+          button.classList.add("incorrect");
+
+          optionsContainer.children[question.answer]
+            .classList.add("correct");
+        }
+
+        Array.from(optionsContainer.children).forEach(optionButton => {
+          optionButton.disabled = true;
+        });
+
+        nextButton.hidden = false;
+      });
+
+      optionsContainer.appendChild(button);
+    });
+
+    giftContent.appendChild(optionsContainer);
+    giftContent.appendChild(feedback);
+    giftContent.appendChild(nextButton);
+
+    nextButton.addEventListener("click", () => {
+      currentQuestion++;
+
+      if (currentQuestion < questions.length) {
+        answered = false;
+        showQuestion();
+      } else {
+        showResult();
+      }
+    });
+  }
+
+  function showResult() {
+    giftContent.replaceChildren();
+
+    const heading = document.createElement("h3");
+    heading.textContent = "¡Terminaste el quiz! ❤️";
+    heading.className = "quiz-question";
+
+    const result = document.createElement("p");
+    result.className = "quiz-result";
+    result.textContent =
+      `Tu puntuación: ${score} de ${questions.length}`;
+
+    const message = document.createElement("p");
+
+    if (score === questions.length) {
+      message.textContent =
+        "¡Increíble! Te sabes nuestra historia de memoria. Eres mi persona favorita. ❤️";
+    } else if (score >= questions.length / 2) {
+      message.textContent =
+        "¡Muy bien! Tenemos muchos recuerdos que nunca voy a olvidar. Te amo. 🥰";
+    } else {
+      message.textContent =
+        "Parece que tenemos que crear muchos más recuerdos juntos. ¡Y eso me encanta! ❤️";
+    }
+
+    giftContent.append(heading, result, message);
+  }
+
+  showQuestion();
+}
+
   function openGift(gift) {
     document.getElementById("modal-day").textContent =
       `Día ${gift.day} · ${gift.title}`;
@@ -98,6 +215,12 @@
     message.style.whiteSpace = "pre-line";
     message.style.lineHeight = "1.7";
     giftContent.appendChild(message);
+    if (gift.quiz) {
+      renderQuiz(gift.quiz);
+      modal.hidden = false;
+      document.getElementById("close-modal").focus();
+      return;
+    }
 
     const photos = gift.images || (gift.image ? [gift.image] : []);
 
