@@ -163,7 +163,7 @@ const CALENDAR_CONFIG = {
       link: "",
       linkText: ""
     },
-    { day: 17, time: "09:00", title: "Mi parte favorita", message: "Mi parte favorita de cualquier día es compartirlo contigo.", image: "", link: "", linkText: "" },
+    { day: 17, time: "09:00", title: "Mi parte favorita", message: "Mi parte favorita de cualquier día es compartirlo contigo, estar contigo. Nos vemos a las 3:30 en Semilla Cafe Coworking Calle 39 C #73-7. Para que nos tomemos un cafecito y trabajemos juntas", image: "", link: "", linkText: "" },
     { day: 18, time: "06:00", title: "Un deseo para nosotros", message: "Deseo que sigamos coleccionando momentos, viajes, risas y aventuras.", image: "", link: "", linkText: "" },
     { day: 19, time: "06:00", title: "Una sorpresa", message: "¡Hoy toca sorpresa! Aquí puedes escribir una pista o contarle qué preparaste.", image: "", link: "", linkText: "" },
     { day: 20, time: "06:00", title: "Nuestro próximo plan", message: "Se viene un plan que quiero vivir contigo...", image: "", link: "", linkText: "" },
