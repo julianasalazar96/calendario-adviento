@@ -164,12 +164,12 @@ const CALENDAR_CONFIG = {
       linkText: ""
     },
     { day: 17, time: "09:00", title: "Mi parte favorita", message: "Mi parte favorita de cualquier día es compartirlo contigo, estar contigo. Nos vemos a las 3:30 en Semilla Cafe Coworking Calle 39 C #73-7. Para que nos tomemos un cafecito y trabajemos juntas", image: "", link: "", linkText: "" },
-    { day: 18, time: "06:00", title: "Un deseo para nosotros", message: "Deseo que sigamos coleccionando momentos, viajes, risas y aventuras.", image: "", link: "", linkText: "" },
-    { day: 19, time: "06:00", title: "Una sorpresa", message: "¡Hoy toca sorpresa! Aquí puedes escribir una pista o contarle qué preparaste.", image: "", link: "", linkText: "" },
-    { day: 20, time: "06:00", title: "Nuestro próximo plan", message: "Se viene un plan que quiero vivir contigo...", image: "", link: "", linkText: "" },
-    { day: 21, time: "06:00", title: "Gracias por existir", message: "Gracias por acompañarme, por quererme y por ser tú.", image: "", link: "", linkText: "" },
-    { day: 22, time: "06:00", title: "Un momento para nosotros", message: "Hoy quiero que hagamos algo que nos encante a los dos.", image: "", link: "", linkText: "" },
-    { day: 23, time: "06:00", title: "Casi Navidad", message: "Mañana es Navidad, pero mi regalo favorito sigue siendo tenerte en mi vida.", image: "", link: "", linkText: "" },
-    { day: 24, time: "06:00", title: "Feliz Navidad, mi amor", message: "Gracias por hacer mi vida más bonita. Que esta sea una de muchas Navidades juntos. Te amo. ❤️", image: "", link: "", linkText: "" }
+    { day: 18, time: "10:00", title: "Un deseo para nosotros", message: "Deseo que sigamos coleccionando momentos, viajes, risas y aventuras.", image: "", link: "", linkText: "" },
+    { day: 19, time: "10:00", title: "Una sorpresa", message: "¡Hoy toca sorpresa! Aquí puedes escribir una pista o contarle qué preparaste.", image: "", link: "", linkText: "" },
+    { day: 20, time: "10:00", title: "Nuestro próximo plan", message: "Se viene un plan que quiero vivir contigo...", image: "", link: "", linkText: "" },
+    { day: 21, time: "10:00", title: "Gracias por existir", message: "Gracias por acompañarme, por quererme y por ser tú.", image: "", link: "", linkText: "" },
+    { day: 22, time: "10:00", title: "Un momento para nosotros", message: "Hoy quiero que hagamos algo que nos encante a los dos.", image: "", link: "", linkText: "" },
+    { day: 23, time: "10:00", title: "Casi Navidad", message: "Mañana es Navidad, pero mi regalo favorito sigue siendo tenerte en mi vida.", image: "", link: "", linkText: "" },
+    { day: 24, time: "10:00", title: "Feliz Navidad, mi amor", message: "Gracias por hacer mi vida más bonita. Que esta sea una de muchas Navidades juntos. Te amo. ❤️", image: "", link: "", linkText: "" }
   ]
 };
