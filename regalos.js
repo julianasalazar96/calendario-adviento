@@ -164,7 +164,7 @@ const CALENDAR_CONFIG = {
       linkText: ""
     },
     { day: 17, time: "09:00", title: "Mi parte favorita", message: "Mi parte favorita de cualquier día es compartirlo contigo, estar contigo. Nos vemos a las 3:30 en Semilla Cafe Coworking Calle 39 C #73-7. Para que nos tomemos un cafecito y trabajemos juntas", image: "", link: "", linkText: "" },
-    { day: 18, time: "10:00", title: `Mi deseo es que algún día la distancia deje de ser parte de nuestra historia y podamos construir ese hogar que tantas veces hemos imaginado. Que llegue el momento en el que despertar juntas, compartir los días buenos y también los difíciles, hacer planes de último minuto o simplemente estar en silencio abrazadas sea parte de nuestra cotidianidad.
+    { day: 18, time: "10:00", title: "Mi parte favorita", message: `Mi deseo es que algún día la distancia deje de ser parte de nuestra historia y podamos construir ese hogar que tantas veces hemos imaginado. Que llegue el momento en el que despertar juntas, compartir los días buenos y también los difíciles, hacer planes de último minuto o simplemente estar en silencio abrazadas sea parte de nuestra cotidianidad.
 
 Quiero que sigamos descubriendo lugares, sumando viajes, conociendo el mundo y creando recuerdos que algún día nos hagan sonreír al recordarlos. Pero, más que todos los destinos que nos esperan, deseo que nunca perdamos eso tan bonito que hemos encontrado la una en la otra: esa tranquilidad y esa complicidad de poder ser nosotras mismas, disfrutar de las pequeñas cosas y sentir que estamos exactamente donde queremos estar.
 
