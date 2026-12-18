@@ -164,7 +164,11 @@ const CALENDAR_CONFIG = {
       linkText: ""
     },
     { day: 17, time: "09:00", title: "Mi parte favorita", message: "Mi parte favorita de cualquier día es compartirlo contigo, estar contigo. Nos vemos a las 3:30 en Semilla Cafe Coworking Calle 39 C #73-7. Para que nos tomemos un cafecito y trabajemos juntas", image: "", link: "", linkText: "" },
-    { day: 18, time: "10:00", title: "Un deseo para nosotros", message: "Deseo que sigamos coleccionando momentos, viajes, risas y aventuras.", image: "", link: "", linkText: "" },
+    { day: 18, time: "10:00", title: `Mi deseo es que algún día la distancia deje de ser parte de nuestra historia y podamos construir ese hogar que tantas veces hemos imaginado. Que llegue el momento en el que despertar juntas, compartir los días buenos y también los difíciles, hacer planes de último minuto o simplemente estar en silencio abrazadas sea parte de nuestra cotidianidad.
+
+Quiero que sigamos descubriendo lugares, sumando viajes, conociendo el mundo y creando recuerdos que algún día nos hagan sonreír al recordarlos. Pero, más que todos los destinos que nos esperan, deseo que nunca perdamos eso tan bonito que hemos encontrado la una en la otra: esa tranquilidad y esa complicidad de poder ser nosotras mismas, disfrutar de las pequeñas cosas y sentir que estamos exactamente donde queremos estar.
+
+No sé cómo ni cuándo se irán dando todos esos planes, pero sí sé que quiero seguir construyéndolos contigo. Porque no se trata solamente de todos los lugares a los que quiero ir, sino de que quiero vivirlos a tu lado. Y, al final, mi lugar favorito no será ningún destino, sino el lugar al que podamos llamar hogar y que construyamos juntas. No importa el destino desde que sea contigo, a todo si. TE AMOOO MI AMOOOOOR ❤️`, image: "", link: "", linkText: "" },
     { day: 19, time: "10:00", title: "Una sorpresa", message: "¡Hoy toca sorpresa! Aquí puedes escribir una pista o contarle qué preparaste.", image: "", link: "", linkText: "" },
     { day: 20, time: "10:00", title: "Nuestro próximo plan", message: "Se viene un plan que quiero vivir contigo...", image: "", link: "", linkText: "" },
     { day: 21, time: "10:00", title: "Gracias por existir", message: "Gracias por acompañarme, por quererme y por ser tú.", image: "", link: "", linkText: "" },
